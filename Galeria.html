@@ -1,39 +1,83 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-     <link rel="stylesheet" href="css/style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MINHA GALERIA</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <title>Portfólio do Juan - Galeria</title>
 </head>
-<body>
+<body class="bg-zinc-950 text-zinc-100 font-sans min-h-screen flex flex-col">
+
+ 
+  <header class="bg-zinc-900 border-b border-blue-950/60 shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <h1 class="titulo-principal text-2xl md:text-3xl font-extrabold tracking-tight text-blue-500 text-center">
+        JUAN DE OLIVEIRA SANTIAGO
+      </h1>
+      <nav class="menu">
+        <ul class="flex flex-wrap justify-center gap-4 text-sm md:text-base font-medium">
+          <li><a href="index.html" class="text-zinc-300 hover:text-blue-400 transition">Página principal</a></li>
+          <li><a href="sobre.html" class="text-zinc-300 hover:text-blue-400 transition">Sobre Mim</a></li>
+          <li><a href="contato.html" class="text-zinc-300 hover:text-blue-400 transition">Contato</a></li>
+          <li><a href="galeria.html" class="text-blue-500 hover:text-blue-400 transition">Galeria de fotos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <main class="max-w-5xl mx-auto px-4 py-10 flex-grow space-y-12">
+
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
    
-    <header><h1>GALERIA DE FOTOS</h1></header>
+      <section class="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-lg">
+        <h2 class="text-xl font-bold text-blue-500 mb-4">FOTOS ALEATÓRIAS</h2>
+        <img class="mapa max-h-48 object-contain rounded-lg" src="imgs/Ale.png" alt="Fotos ALEATÓRIAS">
+      </section>
+
     
-    <div class="menu">
+      <section class="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-lg">
+        <h2 class="text-xl font-bold text-blue-500 mb-4">FOTOS COM MEUS AMIGOS</h2>
+        <img class="mapa max-h-48 object-contain rounded-lg" src="imgs/amg.png" alt="Foto dos AMIGOS">
+      </section>
+
+      
+      <section class="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-lg">
+        <h2 class="text-xl font-bold text-blue-500 mb-4">FOTOS MINHAS</h2>
+        <img class="mapa max-h-48 object-contain rounded-lg" src="imgs/Eu.png" alt="Fotos do JUAN">
+      </section>
+
+      
+      <section class="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-lg">
+        <h2 class="text-xl font-bold text-blue-500 mb-4">FOTOS DO NONO ANO</h2>
+        <img class="mapa max-h-48 object-contain rounded-lg" src="imgs/Nono.png" alt="Fotos do NONO ano do juan">
+      </section>
+
+      
+      <section class="md:col-span-2 bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-lg">
+        <h2 class="text-xl font-bold text-blue-500 mb-4">FOTOS DO VÔLEI</h2>
+        <img class="mapa max-h-48 object-contain rounded-lg" src="imgs/volei.png" alt="Fotos do VÔLEI">
+      </section>
+
+    </div>
+
+    
+    <div class="text-center pt-4">
+      <a href="index.html" class="inline-block bg-blue-600 hover:bg-blue-500 text-white font-bold px-8 py-3.5 rounded-xl shadow-lg shadow-blue-600/25 transition transform hover:-translate-y-0.5">
+        Voltar para o Início
+      </a>
+    </div>
+
+  </main>
+
   
-        <table>
-    <nav>
-        <th> <a href="index.html"> Página principal</a></th>
-        <th> <a href="sobre.html"> Sobre Mim </a> </th>
-         <th> <a href="contato.html">Contato </a> </th>
-         <th> <a href="Galeria.html"> Galeria</a> </th>
-    </nav>
-        </table>
-  </div> 
-         <H2>FOTOS ALEATÓRIAS</H2>
-  <img class="mapa" src="imgs/Ale.png" alt="Fotos ALEATÓRIAS"  >
-         <H2>FOTOS COM MEUS AMIGOS</H2>
-  <img class="mapa" src="imgs/amg.png" alt="Foto dos AMIGOS"  >
-         <H2>FOTOS MINHAS</H2>
-  <img class="mapa" src="imgs/Eu.png" alt="Fotos do JUAN"  >
-         <H2>FOTOS DO NONO ANO</H2>
-  <img class="mapa" src="imgs/Nono.png" alt="Fotos do NONO ano do juan"  >
-         <H2>FOTOS DO VÔLEI</H2>
-  <img class="mapa" src="imgs/volei.png" alt="Fotos do VÔLEI"  >
+  <footer class="bg-zinc-900 border-t border-zinc-800 py-6 text-center text-sm text-zinc-400">
+    <p>&copy; 2026 Juan Oliveira - Portfólio desenvolvido na disciplina de HTML/CSS.</p>
+  </footer>
 
-
-    
-   <footer><p>&copy; 2026 Juan Oliveira - Portfólio desenvolvido na disciplina de HTML/CSS.</p></footer>
 </body>
 </html>
+

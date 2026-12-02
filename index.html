@@ -1,54 +1,74 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/style.css">
   <title>Portfólio do Juan</title>
 </head>
-<body>
-   <header> <h1>JUAN DE OLIVEIRA SANTIAGO</h1> </header>
-    
-    <div class="menu">
-    <nav>
-        <table>
-        <th> <a href="index.html">Página principal  <a><th>
-        <th> <a href="sobre.html">Sobre Mim  </a> </th>
-        <th> <a href="contato.html">Contato  </a> </th>
-        <th> <a href="Galeria.html">Galeria de fotos  </a> </th>
+<body class="bg-zinc-950 text-zinc-100 font-sans min-h-screen flex flex-col">
 
-     </table>
-    </nav>
-      
-  </div> 
+ 
+  <header class="bg-zinc-900 border-b border-blue-950/60 shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <h1 class="titulo-principal text-2xl md:text-3xl font-extrabold tracking-tight text-blue-500 text-center">
+        JUAN DE OLIVEIRA SANTIAGO
+      </h1>
+      <nav class="menu">
+        <ul class="flex flex-wrap justify-center gap-4 text-sm md:text-base font-medium">
+          <li><a href="index.html" class="text-blue-500 hover:text-blue-400 transition">Página principal</a></li>
+          <li><a href="sobre.html" class="text-zinc-300 hover:text-blue-400 transition">Sobre Mim</a></li>
+          <li><a href="contato.html" class="text-zinc-300 hover:text-blue-400 transition">Contato</a></li>
+          <li><a href="galeria.html" class="text-zinc-300 hover:text-blue-400 transition">Galeria de fotos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <main class="max-w-5xl mx-auto px-4 py-10 flex-grow space-y-12">
+    
    
-  
-<div class="apres">
-    <img class="img_apres" src="imgs/ftjuan.png" alt="Foto do juan"  >
-  <ul>
-    <li>Gostos:Vôlei,Estudar Matématica,Conversar,Tirar Fotos e Fazer Design.</li>
-     <li>Curso:Informática 1.</li>
-    <li>Frase:"A vida começa quando você aprende a se amar antes dos outros."</li>
-    </ul>
-</div>
-        
-<div class="tec">
-    <h2>Tecnologias</h2>
-    <img  class="mapa" src="imgs/tec.png" alt="Python,HTML,CSS e PHP"  >
-  
+    <section class="apres bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center gap-8 shadow-lg">
+      <img src="imgs/juan.png" alt="Foto do Juan" class="img_apres w-40 h-40 md:w-48 md:h-48 object-cover rounded-full border-4 border-blue-600 shadow-md shadow-blue-600/20 shrink-0">
+      <ul class="space-y-3 text-zinc-300 text-base md:text-lg">
+        <li>
+          <strong class="text-blue-500">Gostos:</strong> Vôlei, Estudar Matemática, Conversar, Tirar Fotos, Dançar e Ouvir Músicas.
+        </li>
+        <li>
+          <strong class="text-blue-500">Curso:</strong> Informática 1.
+        </li>
+        <li class="italic text-zinc-400 pt-2 border-t border-zinc-800">
+          <strong class="not-italic text-blue-500">Frase:</strong> "Tenho um coração que sente demais, uma mente que não para e uma força que mesmo em silêncio nunca me deixa desistir."
+        </li>
+      </ul>
+    </section>
+
     
-</div>
-    <div class="fer">
-    <h2>Ferramentas</h2>
-    <img  class="mapa" src="imgs/ferra.png" alt="github,git e vs code"  >
-  
-    
-</div>
-<div class="qt">
-<a href="https://github.com/JuanOliveira6/questphp.git">Questões de PHP</a>
-</div>
-    
-    
-    <footer><p>&copy; 2026 Juan Oliveira - Portfólio desenvolvido na disciplina de HTML/CSS.</p></footer>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <section class="tec bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-lg">
+        <h2 class="text-xl font-bold text-blue-500 mb-4">Tecnologias</h2>
+        <img src="imgs/tec.png" alt="Python, HTML, CSS e PHP" class="mapa max-h-48 object-contain rounded-lg">
+      </section>
+      <section class="fer bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center text-center shadow-lg">
+        <h2 class="text-xl font-bold text-blue-500 mb-4">Ferramentas</h2>
+        <img src="imgs/ferra.png" alt="GitHub, Git e VS Code" class="mapa max-h-48 object-contain rounded-lg">
+      </section>
+    </div>
+
+   
+    <div class="qt text-center pt-4">
+      <a href="https://github.com/JuanOliveira6/questphp.git" target="_blank" rel="noopener noreferrer" class="btn-github inline-block bg-blue-600 hover:bg-blue-500 text-white font-bold px-8 py-3.5 rounded-xl shadow-lg shadow-purple-600/25 transition transform hover:-translate-y-0.5">
+        Questões de PHP
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="bg-zinc-900 border-t border-zinc-800 py-6 text-center text-sm text-zinc-400">
+    <p>&copy; 2026 Juan Oliveira - Portfólio desenvolvido na disciplina de HTML/CSS.</p>
+  </footer>
+
 </body>
 </html>

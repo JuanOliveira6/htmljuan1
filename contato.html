@@ -1,47 +1,68 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="css/style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PÁGINA DE CONTATO</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Contato - Portfólio do Juan</title>
 </head>
 <body>
-   <header><h1>MEUS CONTATOS</h1></header>
-      <div class="menu">
-    <nav >
-        <table>
-        <th> <a href="index.html">Página principal  <a><th>
-        <th> <a href="sobre.html">Sobre Mim  </a> </th>
-        <th> <a href="contato.html">Contato  </a> </th>
-        <th> <a href="Galeria.html">Galeria de fotos  </a> </th>
 
-     </table>
-    </nav>
-      
-  </div> 
  
+  <header>
+    <div class="header-container">
+      <h1 class="titulo-principal">JUAN DE OLIVEIRA SANTIAGO</h1>
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Página principal</a></li>
+          <li><a href="sobre.html">Sobre Mim</a></li>
+          <li><a href="contato.html" class="ativo">Contato</a></li>
+          <li><a href="galeria.html">Galeria de fotos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
   
-  <div class="insta">
-<a href="https://www.instagram.com/_juan.olvr/" target="_blank">
-<img src="imgs/ins2.jpg" alt="Instagram Logo" >
-</a><h3>MEU INSTAGRAM</h3></div>
+  <main>
 
+    <section class="card centro">
+      <h2>Meus Contatos</h2>
+      <p style="color: #a1a1aa;">Clique em qualquer um dos cartões abaixo para falar comigo ou ver meus projetos.</p>
+    </section>
 
-<div class="email">
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=juanoliveirasantiago1@gmail.com" target="_blank">
-<img src="imgs/gmail.png"> </a>
-<h3>MEU EMAIL</h3>
-</div>
+    
+    <div class="grid-3">
 
+     
+      <a href="https://www.instagram.com/_juan.olvr/" target="_blank" rel="noopener noreferrer" class="card contato-card insta">
+        <img src="imgs/ins2.jpg" alt="Instagram Logo">
+        <h3>MEU INSTAGRAM</h3>
+        <p>@_juan.olvr</p>
+      </a>
 
-<div class="Github">
-<a href="https://github.com/JuanOliveira6" target="_blank">
-<img src="imgs/GitHub_Invertocat_Logo.svg.webp"> </a>
-<h3>MEU GITHUB</h3>
-</div>
+      
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=juanoliveirasantiago1@gmail.com" target="_blank" rel="noopener noreferrer" class="card contato-card email">
+        <img src="imgs/gmail.png" alt="Gmail Logo">
+        <h3>MEU EMAIL</h3>
+        <p>juanoliveirasantiago1@gmail.com</p>
+      </a>
 
+      
+      <a href="https://github.com/JuanOliveira6" target="_blank" rel="noopener noreferrer" class="card contato-card Github">
+        <img src="imgs/GitHub_Invertocat_Logo.svg.webp" alt="GitHub Logo">
+        <h3>MEU GITHUB</h3>
+        <p>github.com/JuanOliveira6</p>
+      </a>
 
-  <footer><p>&copy; 2026 Juan Oliveira - Portfólio desenvolvido na disciplina de HTML/CSS.</p></footer>
+    </div>
+
+  </main>
+
+ 
+  <footer>
+    <p>&copy; 2026 Juan Oliveira - Portfólio desenvolvido na disciplina de HTML/CSS.</p>
+  </footer>
+
 </body>
 </html>
